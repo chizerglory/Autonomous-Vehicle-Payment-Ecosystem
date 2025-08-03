@@ -231,7 +231,6 @@
       { user: tx-sender }
       { balance: (- passenger-balance total-fare) }
     )
-    
     ;; Add earnings to vehicle owner balance
     (let
       (
