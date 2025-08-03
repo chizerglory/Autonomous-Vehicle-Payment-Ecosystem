@@ -205,7 +205,6 @@
     (ok (+ current-balance amount))
   )
 )
-
 ;; Create and pay for a trip
 (define-public (create-trip
   (vehicle-id (string-ascii 50))
