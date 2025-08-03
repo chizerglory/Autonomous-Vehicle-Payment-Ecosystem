@@ -268,7 +268,6 @@
     (ok trip-id)
   )
 )
-
 ;; Withdraw funds from user balance
 (define-public (withdraw-funds (amount uint))
   (let
