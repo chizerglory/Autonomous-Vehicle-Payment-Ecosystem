@@ -325,7 +325,6 @@
     (ok true)
   )
 )
-
 ;; Initialize contract (called once during deployment)
 (define-public (initialize)
   (begin
