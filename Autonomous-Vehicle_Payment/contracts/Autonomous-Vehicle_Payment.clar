@@ -259,7 +259,6 @@
         timestamp: (var-get current-timestamp)
       }
     )
-    
     ;; Update vehicle statistics
     (update-vehicle-earnings vehicle-id driver-earnings)
     (add-trip-to-passenger tx-sender trip-id)
