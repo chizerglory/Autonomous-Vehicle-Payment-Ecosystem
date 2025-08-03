@@ -286,7 +286,6 @@
     (ok (- user-balance amount))
   )
 )
-
 ;; Update vehicle status (activate/deactivate)
 (define-public (update-vehicle-status (vehicle-id (string-ascii 50)) (is-active bool))
   (let
