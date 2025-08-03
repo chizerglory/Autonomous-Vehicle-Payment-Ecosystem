@@ -241,7 +241,6 @@
         { balance: (+ owner-balance driver-earnings) }
       )
     )
-    
     ;; Create trip record
     (map-set trips
       { trip-id: trip-id }
